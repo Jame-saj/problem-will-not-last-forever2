@@ -1,0 +1,15 @@
+#Jame {
+  background-color: burlywood;
+}
+
+nav li a {
+  text-decoration: none;
+}
+nav li {
+  list-style: none;
+  display: inline;
+  margin-left: 15px;
+}
+nav li:hover {
+  background-color: aqua;
+}
